@@ -32,7 +32,7 @@ print("output:", interaction.output_text)
 interaction_usage = interaction.usage
 print("interaction usage:", interaction_usage)
 
-cost = estimate_cost(interaction_usage, 1.5, 7.5)
+cost = estimate_cost(interaction_usage, input_price=1.50, output_price=7.50)
 print(f"estimated cost: ${cost:.8f}")
 
 
